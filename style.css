@@ -1,0 +1,51 @@
+/* Reset some default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive layout using flex */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Boxes inside row */
+.box {
+    flex: 1 1 30%;
+    padding: 20px;
+    background-color: lightgray;
+    text-align: center;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .box {
+        width: 100%;
+    }
+}
